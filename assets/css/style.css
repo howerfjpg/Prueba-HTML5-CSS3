@@ -1,0 +1,77 @@
+* {
+ box-sizing: border-box;
+}
+
+:root {
+    --color-primario: #cc9f77;
+    --color-secundario: #dba676;
+    --color-secundario: rgba(173, 122, 73, 0.8);
+    --color-fondo: #c7dab7;
+    --color-titulos: #597261;
+    --color-texto: #000000;
+    --color-links: #6f67e4;
+    --color-boton: #edab91;
+    --color-boton-hover: #f37d60;
+    --fuente-principal: "Times New Roman", Times, serif;
+    --fuente-secundaria: "Arial Narrow", Arial, sans-serif;
+    --fuente-links: Andale Mono, monospace;
+}
+
+body {
+    background-color: var(--color-fondo);
+}
+
+
+/* IA-Sugerencia: Agent/Claude Haiku 4.5 — Me explicó las diferencias entre Flexbox y Grid colocando ejemplos */
+
+nav ul {
+    background-color: var(--color-secundario);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+footer {
+    background-color: var(--color-secundario);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+h1, h2 {
+    color: var(--color-titulos);
+    font-family: var(--fuente-principal);
+}
+
+/* IA-Sugerencia: Agent/Claude Haiku 4.5 — Me explicó por qué la fuente secundaria no se aplica a los "p" y cómo solucionarlo */
+
+p {
+    color: var(--color-texto);
+    font-family: var(--fuente-secundaria);
+}
+
+a {
+    color: var(--color-links);
+    text-decoration: none;
+    font-family: var(--fuente-links);
+}
+
+a:hover {
+    color: var(--color-boton-hover);
+    text-decoration: underline;
+}
+
+button:hover {
+    background-color: var(--color-boton-hover);
+    text-decoration: line-through;
+}
+
+/* IA-Sugerencia: Agent/Claude Haiku 4.5 — Me explicó media query poniendo ejemplos */
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+}
