@@ -1,3 +1,11 @@
+/* IA-Sugerencia: Agent/Claude Haiku 4.5 — Me explicó media query poniendo ejemplos */
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+}
+
 * {
  box-sizing: border-box;
 }
@@ -66,12 +74,4 @@ a:hover {
 button:hover {
     background-color: var(--color-boton-hover);
     text-decoration: line-through;
-}
-
-/* IA-Sugerencia: Agent/Claude Haiku 4.5 — Me explicó media query poniendo ejemplos */
-
-@media (max-width: 768px) {
-    body {
-        font-size: 14px;
-    }
 }
